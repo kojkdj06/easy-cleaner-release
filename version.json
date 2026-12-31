@@ -1,6 +1,6 @@
 {
-  "code": 8,
-  "name": "0.6.1",
-  "sha256": "ff3b4d61be285c87eda713508ca41d1a0c20dbd781aedd514360202ef915cab8",
-  "notes": "업데이트가 잘 되는지 확인하는 버전이에요. 기능은 0.6과 같아요."
+  "code": 9,
+  "name": "0.7",
+  "sha256": "cfb0c2cf832f5c3779784fd28ad4ec5a89de1fe8d6ffe2cddd32e565ec0b7f83",
+  "notes": "새 버전이 나오면 첫 화면에서 알려 드려요."
 }
